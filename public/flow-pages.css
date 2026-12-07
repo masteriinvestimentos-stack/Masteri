@@ -1,0 +1,98 @@
+/* Extensões responsivas para catálogo e fluxo Masteri. */
+.home-vehicles-section { background: #050505; color: var(--white); }
+.home-vehicles-section h2 em { color: var(--gold-light); }
+.vehicle-detail-info h2 em { color: #9a793e; }
+.home-vehicles-section .eyebrow-dark { color: var(--gold-light); }
+.home-vehicles-section .section-intro { color: #b5b5b5; }
+.home-vehicle-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 1rem; align-items: stretch; }
+.home-vehicle-card { min-width: 0; min-height: 100%; overflow: hidden; border: 1px solid rgba(255,255,255,.13); border-radius: 24px; background: #050505; }
+.home-vehicle-link { height: 100%; display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.home-vehicle-link:focus-visible { outline: 3px solid var(--gold-light); outline-offset: -4px; }
+.home-vehicle-gallery { display: flex; gap: .65rem; margin: 1rem 1rem 0; overflow-x: auto; border-radius: 22px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.home-vehicle-gallery::-webkit-scrollbar { display: none; }
+.home-vehicle-gallery img { display: block; flex: 0 0 100%; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #111; scroll-snap-align: start; }
+.home-vehicle-copy { flex: 1; padding: 1.2rem; display: flex; flex-direction: column; align-items: flex-start; gap: .9rem; }
+.home-vehicle-copy h3 { margin: 0; color: var(--white); font: 800 clamp(1.35rem, 3.2vw, 1.8rem)/1.2 var(--sans); text-transform: uppercase; }
+.home-vehicle-price { margin: 0; color: var(--gold); font-size: clamp(1.5rem, 3.8vw, 2.2rem); line-height: 1.2; font-weight: 800; }
+.home-vehicle-mileage { margin: 0; color: var(--white); font-size: clamp(1.05rem, 2.6vw, 1.4rem); font-weight: 800; }
+.home-vehicle-availability { display: grid; gap: .6rem; }
+.home-vehicle-availability p { margin: 0; }
+.home-vehicle-status { color: #17b85c; font-size: clamp(1.05rem, 2.5vw, 1.4rem); font-weight: 800; }
+.home-vehicle-status.availability-unconfirmed,
+.vehicle-availability .vehicle-status.availability-unconfirmed { color: #d2c9b5; font-size: clamp(.9rem, 2.5vw, 1.1rem); }
+.home-vehicle-date { color: #aaa; font-size: clamp(.95rem, 2.1vw, 1.2rem); }
+.home-vehicle-date time { font-variant-numeric: tabular-nums; }
+.home-vehicle-cta { display: flex; width: 100%; min-height: 70px; align-items: center; justify-content: space-between; margin-top: .25rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.12); color: var(--white); font-size: clamp(1.05rem, 2.8vw, 1.4rem); font-weight: 700; }
+.home-vehicle-cta span { color: var(--gold); font-size: 1.25em; }
+.home-vehicle-placeholder { min-height: 310px; padding: 1.4rem; display: flex; flex-direction: column; justify-content: center; border-style: dashed; border-color: rgba(109,83,42,.4); background: rgba(154,121,62,.045); }
+.home-vehicle-placeholder .placeholder-mark { color: #9b773b; font: 400 2.3rem/1 var(--serif); }
+.home-vehicle-placeholder p:last-child { max-width: 260px; margin: .2rem 0 0; color: #68645c; font-size: .76rem; line-height: 1.6; }
+.catalog-controls { min-height: 42px; margin-top: 1rem; display: flex; align-items: center; gap: .6rem; }
+.catalog-controls button { padding: .55rem .75rem; border: 1px solid rgba(166,139,91,.65); color: var(--gold-light); background: transparent; font: 700 .7rem var(--sans); cursor: pointer; }
+.catalog-controls button:hover { background: rgba(166,139,91,.12); }
+.catalog-controls button[hidden] { display: none; }
+.catalog-status { margin: 0 auto 0 0; color: #999; font-size: .71rem; }
+.vehicle-home-note { margin: 1rem 0 0; color: #999; font-size: .73rem; line-height: 1.6; }
+.home-video-section { background: #111317; color: var(--white); }
+.home-video-section h2 em { color: var(--gold-light); }
+.home-video-section .section-intro { color: #c5c2ba; }
+.video-catalog-edit-note { margin: 0 0 1.5rem; padding: .9rem 1rem; border-left: 3px solid var(--gold); background: rgba(201,163,90,.1); color: #e3ded2; font-size: .74rem; line-height: 1.65; }
+.vehicle-video-placeholder { width: 100%; min-height: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; background: repeating-linear-gradient(135deg, #1b1d21 0, #1b1d21 13px, #202227 13px, #202227 26px); color: var(--gold-light); }
+.vehicle-video-placeholder span { font: 300 2.4rem/1 var(--serif); }
+.vehicle-video-placeholder small { font-size: .56rem; letter-spacing: .16em; }
+.vehicle-detail-hero { min-height: 600px; padding: clamp(3rem, 7vw, 6.5rem) max(8.6vw, calc((100vw - 1220px)/2)); display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(2rem, 5vw, 5rem); background: #17191d; }
+.vehicle-detail-copy h1 { margin: 1.2rem 0 1rem; font: 400 clamp(3rem, 5.5vw, 5.4rem)/.98 var(--serif); letter-spacing: -.05em; }
+.vehicle-detail-copy h1 em { color: var(--gold-light); }
+.vehicle-detail-copy > p:not(.eyebrow) { max-width: 480px; color: #d0cec8; font-size: .87rem; line-height: 1.7; }
+.detail-category { color: #c3b389 !important; font-size: .75rem !important; }
+.detail-price { margin: 1.4rem 0 1rem; display: flex; flex-direction: column; gap: .3rem; }
+.detail-price strong { color: var(--gold-light); font: 400 1.8rem/1.15 var(--serif); }
+.detail-price span { color: #c8c5bd; font-size: .72rem; line-height: 1.55; }
+.detail-price-unlisted strong { font-size: 1.3rem; }
+.detail-caveat { margin-top: .8rem; color: #b7b3aa !important; font-size: .68rem !important; }
+.vehicle-detail-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; }
+.vehicle-detail-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #25272b; }
+.vehicle-detail-gallery-single { grid-template-columns: 1fr; }
+.vehicle-detail-info { background: var(--paper); color: var(--ink); }
+.detail-specs { margin-top: -1rem; }
+.vehicle-detail-paragraph { max-width: 760px; color: #55575a; font-size: .86rem; line-height: 1.75; }
+.vehicle-conflict-note { margin: 1rem 0 1.25rem; padding: .9rem 1rem; border-left: 3px solid var(--gold); background: rgba(201,163,90,.12); color: #e0d8c5 !important; font-size: .76rem !important; }
+.analysis-page-banner { min-height: 420px; }
+.selected-vehicle-note { margin-top: 1rem; color: #55575a; font-size: .8rem; }
+.selected-vehicle-note strong { color: #6d532a; }
+.checkout-pending-note, .express-form-pending { margin-top: .8rem; color: #625b4e; font-size: .75rem; line-height: 1.7; }
+.checkout-pending-note[hidden], [data-express-form][hidden] { display: none; }
+.analysis-card-express button:disabled { opacity: .58; cursor: not-allowed; transform: none; }
+.analysis-card-express button:disabled:hover { background: transparent; }
+.completion-page { min-height: 75vh; justify-content: center; }
+.completion-page h1 { margin: 1rem 0; font: 400 clamp(3rem, 6vw, 5.3rem)/1 var(--serif); letter-spacing: -.04em; }
+.completion-page h1 em { color: var(--gold-light); }
+.completion-page > p:not(.eyebrow) { max-width: 650px; }
+.completion-disclaimer { color: #a9a59b !important; font-size: .74rem !important; }
+.completion-page code { color: #59431f; background: rgba(255,255,255,.6); padding: .1rem .25rem; }
+@media (max-width: 900px) {
+  .home-vehicle-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vehicle-detail-hero { grid-template-columns: 1fr; }
+  .vehicle-detail-copy { max-width: 700px; }
+  .vehicle-detail-gallery img { max-height: 440px; }
+}
+@media (max-width: 760px) {
+  .home-vehicle-grid { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 680px) {
+  .home-vehicle-copy { padding: 1rem; }
+  .home-vehicle-copy h3 { font-size: 1.2rem; }
+  .home-vehicle-price { font-size: 1.55rem; }
+  .home-vehicle-mileage { font-size: 1.1rem; }
+  .home-vehicle-placeholder { min-height: 240px; padding: .9rem .65rem; }
+  .home-vehicle-placeholder p:last-child { font-size: .67rem; }
+  .catalog-controls { flex-wrap: wrap; }
+  .catalog-status { flex-basis: 100%; order: -1; }
+  .catalog-controls button { flex: 1; }
+  .vehicle-detail-hero { padding: 3.5rem 1.2rem; gap: 1.4rem; }
+  .vehicle-detail-copy h1 { font-size: clamp(3rem, 14vw, 4.4rem); }
+  .vehicle-detail-gallery { gap: .3rem; }
+  .vehicle-detail-info { padding: 4rem 1.2rem; }
+  .analysis-page-banner { padding-bottom: 2rem; }
+  .completion-page { padding: 4.5rem 1.2rem 6.5rem; }
+}

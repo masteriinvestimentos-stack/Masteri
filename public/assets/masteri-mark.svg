@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Símbolo Masteri">
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="#17191D" stroke="#C9A35A" stroke-width="1.5"/>
+  <path d="M13 45V20l10 12 9-12 9 12 10-12v25" stroke="#E1C27F" stroke-width="3" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M31.5 34v3m0 4v3" stroke="#F7F0DF" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="32" cy="11" r="1.5" fill="#C9A35A"/>
+</svg>
